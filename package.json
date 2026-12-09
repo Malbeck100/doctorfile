@@ -1,0 +1,58 @@
+{
+  "name": "doctorfile",
+  "version": "0.1.0",
+  "description": "Declarative, cross-platform repository preflight & dev-environment checker (doctor.toml) — zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Malbeck100",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Malbeck100/doctorfile.git"
+  },
+  "homepage": "https://github.com/Malbeck100/doctorfile#readme",
+  "bugs": {
+    "url": "https://github.com/Malbeck100/doctorfile/issues"
+  },
+  "keywords": [
+    "doctor",
+    "preflight",
+    "dev-environment",
+    "onboarding",
+    "toml",
+    "dx",
+    "cli",
+    "devtools",
+    "healthcheck",
+    "ci"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "doctorfile": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
+    "test": "npm run build && tsc -p tsconfig.test.json && node scripts/run-tests.mjs",
+    "new-check": "node scripts/new-check.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}

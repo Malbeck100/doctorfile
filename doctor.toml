@@ -1,0 +1,34 @@
+[meta]
+name = "doctorfile"
+description = "Self-check preflight for developing doctorfile"
+
+[[check]]
+type = "command"
+name = "Node.js >= 20"
+bin = "node"
+args = ["--version"]
+version = ">=20.0.0"
+tags = ["toolchain"]
+fix = "Install Node.js 20+ from https://nodejs.org"
+
+[[check]]
+type = "command"
+name = "Git installed"
+bin = "git"
+args = ["--version"]
+tags = ["toolchain"]
+
+[[check]]
+type = "file"
+name = "Dependencies installed"
+path = "node_modules"
+kind = "dir"
+tags = ["deps"]
+fix = "Run npm install"
+
+[[check]]
+type = "disk"
+name = "At least 0.5 GB free disk space"
+min_gb = 0.5
+severity = "warn"
+tags = ["system"]

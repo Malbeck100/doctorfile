@@ -1,0 +1,19 @@
+name: New Preflight Check Plugin
+description: Request or claim a new built-in doctor.toml check plugin
+title: "[Check]: Add <check-id> preflight check"
+labels: ["good first issue", "check"]
+body:
+  - type: input
+    id: check
+    attributes:
+      label: Check ID
+      placeholder: e.g. redis, postgres, docker-daemon, kube-context
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: What should this check validate?
+      description: Expected TOML fields, pass/fail criteria, and helpful remediation message.
+    validations:
+      required: true
