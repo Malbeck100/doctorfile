@@ -10,6 +10,7 @@ export {
   listChecks,
   registerCheck,
 } from "./checks/index.js";
+export { playwrightBrowsersCheck } from "./checks/playwright-browsers.js";
 export { portCheck } from "./checks/port.js";
 export { tcpCheck } from "./checks/tcp.js";
 export { generateDoctorToml } from "./init.js";

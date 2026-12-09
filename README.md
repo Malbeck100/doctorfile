@@ -100,6 +100,7 @@ fix = "Export DATABASE_URL and SESSION_SECRET in your shell"
 | `env` | `envvar` | Required env var names are set & non-empty in `process.env` (never prints values) |
 | `file` | `path`, `exists` | Required file or directory exists (`kind = "file" \| "dir"`) |
 | `tcp` | `socket` | Remote or local TCP `host:port` accepts connections |
+| `playwright-browsers` | — | At least one completed Chromium, Firefox, or WebKit installation in the Playwright cache (honors `PLAYWRIGHT_BROWSERS_PATH`) |
 | `disk` | `space` | Filesystem has at least `min_gb` free disk space |
 | `git` | — | Inside a Git repo + optional `require_clean = true` or `hook = "pre-commit"` |
 
