@@ -5,6 +5,7 @@ import { envCheck } from "./env.js";
 import { fileCheck } from "./file.js";
 import { gitCheck } from "./git.js";
 import { httpCheck } from "./http.js";
+import { nvidiaGpuCheck } from "./nvidia-gpu.js";
 import { playwrightBrowsersCheck } from "./playwright-browsers.js";
 import { portCheck } from "./port.js";
 import { tcpCheck } from "./tcp.js";
@@ -23,6 +24,7 @@ export const BUILTIN_CHECKS: readonly CheckPlugin[] = [
   tcpCheck,
   diskCheck,
   gitCheck,
+  nvidiaGpuCheck,
 ];
 
 const registry = new Map<string, CheckPlugin>();

@@ -101,6 +101,7 @@ fix = "Export DATABASE_URL and SESSION_SECRET in your shell"
 | `file` | `path`, `exists` | Required file or directory exists (`kind = "file" \| "dir"`) |
 | `tcp` | `socket` | Remote or local TCP `host:port` accepts connections |
 | `playwright-browsers` | — | At least one completed Chromium, Firefox, or WebKit installation in the Playwright cache (honors `PLAYWRIGHT_BROWSERS_PATH`) |
+| `nvidia-gpu` | — | One GPU reported by `nvidia-smi` has at least `min_vram_gb` GiB of total VRAM. Omit the threshold to check for any GPU with reported VRAM. |
 | `disk` | `space` | Filesystem has at least `min_gb` free disk space |
 | `git` | — | Inside a Git repo + optional `require_clean = true` or `hook = "pre-commit"` |
 
