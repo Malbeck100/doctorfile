@@ -1,5 +1,6 @@
 export { commandCheck } from "./checks/command.js";
 export { diskCheck } from "./checks/disk.js";
+export { dockerDaemonCheck } from "./checks/docker-daemon.js";
 export { envCheck } from "./checks/env.js";
 export { fileCheck } from "./checks/file.js";
 export { gitCheck } from "./checks/git.js";

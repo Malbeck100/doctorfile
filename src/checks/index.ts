@@ -1,6 +1,7 @@
 import type { CheckPlugin } from "../types.js";
 import { commandCheck } from "./command.js";
 import { diskCheck } from "./disk.js";
+import { dockerDaemonCheck } from "./docker-daemon.js";
 import { envCheck } from "./env.js";
 import { fileCheck } from "./file.js";
 import { gitCheck } from "./git.js";
@@ -22,6 +23,7 @@ export const BUILTIN_CHECKS: readonly CheckPlugin[] = [
   fileCheck,
   tcpCheck,
   diskCheck,
+  dockerDaemonCheck,
   gitCheck,
 ];
 
