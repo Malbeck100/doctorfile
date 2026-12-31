@@ -101,6 +101,7 @@ fix = "Export DATABASE_URL and SESSION_SECRET in your shell"
 | `file` | `path`, `exists` | Required file or directory exists (`kind = "file" \| "dir"`) |
 | `tcp` | `socket` | Remote or local TCP `host:port` accepts connections |
 | `playwright-browsers` | — | At least one completed Chromium, Firefox, or WebKit installation in the Playwright cache (honors `PLAYWRIGHT_BROWSERS_PATH`) |
+| `python-venv` | — | Runs the first Python interpreter found in `.venv` then `venv` under the project directory and checks an optional SemVer range (e.g. `version = ">=3.11, <4"`). No activation needed. |
 | `disk` | `space` | Filesystem has at least `min_gb` free disk space |
 | `git` | — | Inside a Git repo + optional `require_clean = true` or `hook = "pre-commit"` |
 
